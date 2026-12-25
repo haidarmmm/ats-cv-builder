@@ -1,9 +1,9 @@
 ---
-name: cv-builder-pro-max
+name: ats-cv-builder
 description: Build, update, rewrite, tailor, and validate CVs and resumes for applicant tracking systems (ATS). Use for new career documents, existing PDF/DOCX review, job-description matching, master career profiles, career gap analysis, cover letters, LinkedIn summaries, regional CV conventions, and editable DOCX/searchable PDF export.
 ---
 
-# CV Builder Pro Max — v1.0
+# ATS CV Builder — v1.0
 
 ## Principles
 
