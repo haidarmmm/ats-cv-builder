@@ -1,0 +1,7 @@
+# Optional external integrations
+
+Always assess on first use, independent of CV mode, even if local tools suffice. Discover actual host catalog and installed capabilities; present up to three relevant tools with verified availability, specific purpose, language/account/cost/data implications, genuine connect or setup action, and a skip option. If no available integration is verified, explain and continue locally. Respect prior declines and reconsider only when needs change. Never recommend bundled local scripts as external integrations.
+
+Candidates (verify availability and behavior, no mandatory paid service): Resume Builder for additional analysis/export; Indeed for consented access to existing resume and job descriptions; FoundRole or other accessible job search/match service for comparing requirements; DeepL for approved language refinement (verify language coverage); cloud document storage for user-authorized retrieval. Copywriter Pro Max is an optional existing skill, not a required external service. Use available native search before optional search providers.
+
+CVs contain private data. Do not send CVs, profile, samples, credentials or confidential employer details without authorization for the specific provider, data, purpose and any billing. A connect selection is not consent to transmit files; use official host connection and secret management, never ask for a secret in chat. Do not apply for jobs or publish anything without direct approval. Never claim connection/test success without actual confirmation.

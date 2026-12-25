@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "profile_version": 1,
+  "target_roles": [],
+  "language_preferences": [],
+  "facts": [
+    {
+      "category": "experience",
+      "claim": "",
+      "source": "user",
+      "status": "needs_confirmation",
+      "evidence": ""
+    }
+  ],
+  "approved_sections": [],
+  "preferences": {"market": "", "theme": "classic", "file_formats": ["docx", "pdf"]}
+}

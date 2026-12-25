@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "language": "en",
+  "name": "Example Candidate",
+  "headline": "Target Role",
+  "contact": ["City, Country", "email@example.com"],
+  "sections": [
+    {
+      "title": "Professional Summary",
+      "entries": [{"heading": "", "subheading": "", "dates": "", "paragraphs": ["Example summary; replace with verified content."], "bullets": []}]
+    },
+    {
+      "title": "Work Experience",
+      "entries": [{"heading": "Job Title", "subheading": "Employer", "dates": "2022–Present", "paragraphs": [], "bullets": ["Example achievement; replace with verified content."]}]
+    },
+    {
+      "title": "Skills",
+      "entries": [{"heading": "", "subheading": "", "dates": "", "paragraphs": ["Example skills; replace with verified content."], "bullets": []}]
+    }
+  ]
+}

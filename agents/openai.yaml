@@ -1,0 +1,4 @@
+interface:
+  display_name: CV Builder Pro Max
+  short_description: Build, tailor and validate ATS-friendly career documents
+  default_prompt: Use $cv-builder-pro-max to create or improve my ATS-friendly CV.
