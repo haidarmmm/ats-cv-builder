@@ -1,4 +1,4 @@
-# CV Builder Pro Max
+# ATS CV Builder
 
 An AI-powered career document management skill for creating, updating, tailoring and validating professional, ATS-friendly CVs and resumes.
 
